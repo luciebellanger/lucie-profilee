@@ -1,0 +1,106 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="card-white" id="profile-card">
+      <img src="profile.jpg" class="img-circle" id="profile-pic">
+
+      <h1>Hello, I'm Lucie ✨</h1>
+      <h3>Student interested in Economics</h3>
+
+      <p id="bio">
+        I’m passionate about economics, history, animals and music. 
+        I love understanding how the world works, learning from the past, 
+        spending time with animals and listening to music.
+      </p>
+
+      <a href="https://www.ieseg.fr" target="_blank" class="btn">
+        IÉSEG Website
+      </a>
+    </div>
+
+    <div class="card-white">
+      <h2>📊 Economics & History</h2>
+      <p>
+        I’m very interested in economics and history because they help me understand how societies evolve. 
+        Economics allows me to analyze how money, markets and decisions shape the world, 
+        while history gives me context about past events and their impact on today’s society.
+      </p>
+    </div>
+
+    <div class="card-white">
+      <h2>🐾 Animals</h2>
+      <p>
+        I love animals and enjoy spending time with them. They bring joy, comfort and a sense of connection with nature. 
+        Learning about different species and how to protect them is something that really matters to me.
+      </p>
+    </div>
+
+    <div class="card-white">
+      <h2>🎵 Music</h2>
+      <p>
+        Music is a big part of my daily life. I enjoy listening to different styles depending on my mood. 
+        It helps me relax, concentrate and express emotions.
+      </p>
+    </div>
+
+    <div class="card-white">
+      <h2 class="image-title">👩‍🎓 My classmates</h2>
+
+      <div class="image-row">
+        <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe" class="img-circle shadow">
+        <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12" class="img-circle shadow">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" class="img-circle shadow">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d" class="img-circle shadow">
+      </div>
+    </div>
+
+    <div class="card-white">
+      <h2>💻 Python version of my classmates</h2>
+
+      <pre><code>
+camarades = [
+    {"nom": "Emma", "photo": "https://images.unsplash.com/photo-1502685104226-ee32379fefbe"},
+    {"nom": "Lucas", "photo": "https://images.unsplash.com/photo-1527980965255-d3b416303d12"},
+    {"nom": "Sofia", "photo": "https://images.unsplash.com/photo-1544005313-94ddf0286df2"},
+    {"nom": "Yanis", "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d"}
+]
+
+for camarade in camarades:
+    print(f"{camarade['nom']} : {camarade['photo']}")
+      </code></pre>
+    </div>
+
+    <!-- SOCIAL SECTION -->
+    <div class="card-white">
+      <h2>🌐 Follow me</h2>
+      
+      <ul class="list-inline">
+        <li>
+          <a href="https://www.facebook.com/lucie.bellanger.585" target="_blank">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/lucie-bellanger-7394aa387/" target="_blank">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+</body>
+</html>
